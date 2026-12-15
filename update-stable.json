@@ -2,22 +2,19 @@
   "schema": 1,
   "status": "available",
   "channel": "stable",
-  "version_code": 417,
-  "version_name": "4.1.2-test",
-  "min_supported_code": 417,
+  "version_code": 418,
+  "version_name": "4.2.0-test",
+  "min_supported_code": 418,
   "mandatory": true,
-  "published_at": "2026-12-15T14:00:33+03:30",
+  "published_at": "2026-12-15T14:14:34+03:30",
   "apk_urls": [
-    "https://github.com/syfazel/ravangraph-releases/releases/download/v4.1.2-test/RavanGraph-4.1.2-test.apk"
+    "https://github.com/syfazel/ravangraph-releases/releases/download/v4.2.0-test/RavanGraph-4.2.0-test.apk"
   ],
   "apk_size": 27433511,
-  "apk_sha256": "0f69fb755034364bed587e0826a28272868a588cad08c1d7fd4e96ebce748cc6",
+  "apk_sha256": "607df633254d25171afee04b81d0a3dc59f6c2f7d057229205d3ffdc65e11391",
   "notes_fa": [
-    "دانلود و آماده‌سازی آپدیت لازم به صورت خودکار هنگام باز شدن اپ",
-    "نمایش کد و پیام واقعی اندروید اگر نصب رد شود",
-    "تلاش دوباره نصب و نصب با مرورگر اگر نصب درون‌اپ رد شود",
-    "حفظ داده مطالعه و پیش‌نویس آزمون"
+    "تقویت بخش آزمون: سؤال بدون کلید رسمی در نمره حساب نمی‌شود و صریح نمایش داده می‌شود|پرش مستقیم به سؤال علامت‌دار بعدی در آزمون|نمایش صریح متن یا گزینه موجودنبودن در داده|حفظ پیش‌نویس و داده مطالعه و آپدیت خودکار اجباری"
   ],
   "key_id": "dcfe96b41b0ef8cb",
-  "signature": "ZVro1ED4CKcnSwknFPCsgSD23PpTIAD5RxUA59i+DJUgmXq+df2XwNBfPJMxxUBCkqenhXNqDWJYyz5g/ngvCw=="
+  "signature": "KlEou3fvm/cOW4+oXtAgjIR8Z2siVTHD8RlPKLCjmjNEKnKIdKcnfW2llfNc3i3f1Tztf3lprX/98WjAH1p9Dw=="
 }
