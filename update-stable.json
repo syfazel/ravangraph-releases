@@ -4,9 +4,9 @@
   "channel": "stable",
   "version_code": 415,
   "version_name": "4.1.0-test",
-  "min_supported_code": 400,
-  "mandatory": false,
-  "published_at": "2026-12-15T13:32:51+03:30",
+  "min_supported_code": 415,
+  "mandatory": true,
+  "published_at": "2026-12-15T13:40:37+03:30",
   "apk_urls": [
     "https://github.com/syfazel/ravangraph-releases/releases/download/v4.1.0-test/RavanGraph-4.1.0-test.apk"
   ],
@@ -21,5 +21,5 @@
     "برگشت به فهرست با حفظ جای اسکرول"
   ],
   "key_id": "dcfe96b41b0ef8cb",
-  "signature": "cCvBI32XIZ7uPEciiF6f3J/TIWOMmWd1lCYeL2A4a7IBdPxxFNok9YEbyCApknP8KpF2uEouw8DqCrQ+o/0UBg=="
+  "signature": "5qwL0g4FWMeGDxCuXcYwfPkYZlNMeSU76ljz84QKEhi7yo4hXsGJNBUrUyXMW/H0NMrl+CHNooQs2psv47SBDw=="
 }
