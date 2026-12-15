@@ -2,21 +2,21 @@
   "schema": 1,
   "status": "available",
   "channel": "stable",
-  "version_code": 424,
-  "version_name": "4.7.0-test",
-  "min_supported_code": 424,
+  "version_code": 425,
+  "version_name": "4.8.0-test",
+  "min_supported_code": 425,
   "mandatory": true,
-  "published_at": "2026-12-15T21:55:00+03:30",
+  "published_at": "2026-12-15T22:05:00+03:30",
   "apk_urls": [
-    "https://github.com/syfazel/ravangraph-releases/releases/download/v4.7.0-test/RavanGraph-4.7.0-test.apk"
+    "https://github.com/syfazel/ravangraph-releases/releases/download/v4.8.0-test/RavanGraph-4.8.0-test.apk"
   ],
   "apk_size": 27487133,
-  "apk_sha256": "5ebfe943a50847f30693ac3f04254c0562980050b1788700798af807a2db06f1",
+  "apk_sha256": "79a0212ce05b0265c629f8c30464f2d654dac914c2e68438c2074040554a662f",
   "notes_fa": [
-    "گزارش مشکل از داخل برنامه: دکمه گزارش مشکل در تنظیمات و ارسال خودکار خطای نصب و خطاهای مهم با نسخه برنامه و مدل گوشی، بدون اسکرین‌شات و بدون محتوای مطالعه",
-    "اطلاعات بهتر مشتری و موقعیت دقیق فقط با اجازه شما، با کلید خاموش کردن در تنظیمات",
+    "بخش پشتیبانی داخل برنامه: بدون نام و رمز پیام بفرستید و پاسخ را همان‌جا بگیرید؛ نشان پیام تازه و حفظ پیش‌نویس و تلاش دوباره هنگام خطا؛ وقتی برنامه بسته است اعلان فوری نمی‌آید",
+    "گزارش مشکل از داخل برنامه و اطلاعات بهتر مشتری و موقعیت دقیق فقط با اجازه شما، با کلید خاموش کردن در تنظیمات",
     "آپدیت خودکار اجباری هنگام باز شدن اپ و حفظ داده مطالعه و پیش‌نویس آزمون"
   ],
   "key_id": "dcfe96b41b0ef8cb",
-  "signature": "C59M8VT3zZ7CaO0hpgnauIvKc7UFY0GM8/3bN6g74LRdqYu/ZDp4cLUvqL/qWhCUtoqVazuesfeTW6w7eWSZDw=="
+  "signature": "VpOt3GbgV0lK+NTSMxgxBCfZbEsDtpR9UjBjtWrg7fILhlxz7NQ93aduc3DgU0Yk8CXw+pOceuVQaJ2FmDgtBg=="
 }
