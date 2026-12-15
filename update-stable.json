@@ -1,18 +1,21 @@
 {
   "schema": 1,
-  "status": "no_release",
+  "status": "available",
   "channel": "stable",
-  "version_code": 0,
-  "version_name": null,
-  "min_supported_code": 0,
+  "version_code": 414,
+  "version_name": "4.0.14-test",
+  "min_supported_code": 400,
   "mandatory": false,
-  "published_at": "2026-12-15T09:58:23+03:30",
-  "apk_urls": [],
-  "apk_size": 0,
-  "apk_sha256": null,
+  "published_at": "2026-12-15T12:45:10+03:30",
+  "apk_urls": [
+    "https://github.com/syfazel/ravangraph-releases/releases/download/v4.0.14-test/RavanGraph-4.0.14-test.apk"
+  ],
+  "apk_size": 27417127,
+  "apk_sha256": "3beb2be0f7de39ba955d174598f9dc0a86b2cd3d3a069ae6be271051df4b2de3",
   "notes_fa": [
-    "نسخه ۴ روان‌گراف در حال ساخت است؛ هنوز نسخه‌ای در کانال پایدار منتشر نشده است."
+    "نسخه ۴ روان‌گراف: انتشار و آپدیت خودکار درون‌برنامه‌ای، زیرساخت‌های کمکی پشت هر ویژگی، بازبینی سرعت و گرافیک و رفع حس لگ شروع",
+    "۸۳۰ سؤال و ۳۵۲ خوشه؛ بسته محتوای امضاشده برای آپدیت سبک داده"
   ],
   "key_id": "dcfe96b41b0ef8cb",
-  "signature": "jLOb9B4bJA5tS0C4rcwVKoR1rf4UP6nA+tWvy/Dl2+9S+7AoxPReG6uVl3OxvDYyE4vxUbFaht/aFBnH1mY0Dw=="
+  "signature": "4kl+QzJi4+EH/VZ7SP1ZQzvKfuan9iu2qwwaDw38MrUsVlH8pfdbv8TC6vdZlFQI/UmEO6ibKGlp6tOJGKo5CA=="
 }
