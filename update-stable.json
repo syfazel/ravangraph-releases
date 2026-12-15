@@ -2,22 +2,24 @@
   "schema": 1,
   "status": "available",
   "channel": "stable",
-  "version_code": 414,
-  "version_name": "4.0.14-test",
+  "version_code": 415,
+  "version_name": "4.1.0-test",
   "min_supported_code": 400,
   "mandatory": false,
-  "published_at": "2026-12-15T12:45:10+03:30",
+  "published_at": "2026-12-15T13:32:51+03:30",
   "apk_urls": [
-    "https://github.com/syfazel/ravangraph-releases/releases/download/v4.0.14-test/RavanGraph-4.0.14-test.apk"
+    "https://github.com/syfazel/ravangraph-releases/releases/download/v4.1.0-test/RavanGraph-4.1.0-test.apk"
   ],
-  "apk_size": 27417127,
-  "apk_sha256": "3beb2be0f7de39ba955d174598f9dc0a86b2cd3d3a069ae6be271051df4b2de3",
+  "apk_size": 27425319,
+  "apk_sha256": "33b4408c913a3e8ae5bad02eb3239f31ba63ded271bceb07dd29125f7cfacc11",
   "notes_fa": [
-    "بانک ۸۳۰ سؤال دکتری روانشناسی شخصیت و روان‌درمانی از ۱۵ دوره ۱۳۹۱ تا ۱۴۰۵",
-    "جست‌وجوی فارسی و فیلتر سال و نظریه‌پرداز و برچسب و خوشه‌های سؤال‌های تکراری و نزدیک",
-    "آزمون زمان‌دار با پیش‌نویس و بازیابی و نتیجه و تحلیل و نشانه و یادداشت و غلط‌ها و تاریخچه و تسلط",
-    "کار آفلاین و آپدیت درون‌اپ و بسته محتوای امضاشده"
+    "پاسخ آشکار و پنهان برای خودسنجی در خواندن سؤال",
+    "گزینه‌های لمسی کامل و نمایش انتخاب تو و درست یا نادرست آن",
+    "نوار پیشرفت جای سؤال در خواندن",
+    "سؤال‌های نزدیک خوشه از داخل خواندن",
+    "یادداشت با وضعیت ذخیره و ذخیره آرام هنگام جابه‌جایی",
+    "برگشت به فهرست با حفظ جای اسکرول"
   ],
   "key_id": "dcfe96b41b0ef8cb",
-  "signature": "aIBAZhktMez0nSAgIvkb1qyeq55UXHiJLPC0EWXazQqc4WZcVjFZA8FeD34XwGIPmEMqG33DvZz7fDDZAp1/BQ=="
+  "signature": "cCvBI32XIZ7uPEciiF6f3J/TIWOMmWd1lCYeL2A4a7IBdPxxFNok9YEbyCApknP8KpF2uEouw8DqCrQ+o/0UBg=="
 }
