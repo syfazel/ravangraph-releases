@@ -2,20 +2,21 @@
   "schema": 1,
   "status": "available",
   "channel": "stable",
-  "version_code": 422,
-  "version_name": "4.5.0-test",
-  "min_supported_code": 422,
+  "version_code": 423,
+  "version_name": "4.6.0-test",
+  "min_supported_code": 423,
   "mandatory": true,
-  "published_at": "2026-12-15T20:24:09+03:30",
+  "published_at": "2026-12-15T21:45:00+03:30",
   "apk_urls": [
-    "https://github.com/syfazel/ravangraph-releases/releases/download/v4.5.0-test/RavanGraph-4.5.0-test.apk"
+    "https://github.com/syfazel/ravangraph-releases/releases/download/v4.6.0-test/RavanGraph-4.6.0-test.apk"
   ],
-  "apk_size": 27458280,
-  "apk_sha256": "87ba6714bdd01aa7dbe33bba4e46af4c198cc6e7fdae4cce9edf94a86fdfd76f",
+  "apk_size": 27470568,
+  "apk_sha256": "936830fbe88d5b2d0ca42e110786a22d22ec33f299beccca5493080d5389e284",
   "notes_fa": [
-    "موقعیت دقیق دستگاه فقط با اجازهٔ شما و فقط وقتی برنامه باز است برای تحلیل مشتری ارسال می‌شود؛ در تنظیمات کلید خاموش کردن دارد و رد کردن اجازه هیچ بخشی از برنامه را قفل نمی‌کند",
-    "۸۳۰ سؤال دکتری روانشناسی شخصیت و نظریه‌های روان‌درمانی از ۱۵ دورهٔ ۱۳۹۱ تا ۱۴۰۵، جست‌وجو و فیلتر، خوشه‌های سؤال‌های تکراری، آزمون زمان‌دار با پیش‌نویس و بازیابی، نشانه و یادداشت و غلط‌ها و تاریخچه، کار آفلاین و آپدیت داخل برنامه"
+    "اطلاعات بهتر مشتری برای تحلیل: مدل گوشی و نسخه اندروید و نوع اتصال و شمارش استفاده از بخش‌های برنامه، بدون نام و رمز و بدون محتوای مطالعه و با کلید خاموش کردن در تنظیمات",
+    "موقعیت دقیق فقط با اجازه شما و فقط وقتی برنامه باز است؛ رد کردن اجازه هیچ بخشی را قفل نمی‌کند",
+    "آپدیت خودکار اجباری هنگام باز شدن اپ و حفظ داده مطالعه و پیش‌نویس آزمون"
   ],
   "key_id": "dcfe96b41b0ef8cb",
-  "signature": "RjfuWg2BqpoM1tQ+qDm2ukC6xu9raQUVcQpbP4/vG33vBCwCnjtDw09I6rorGkgE2fQ7DdJFDlBkyM1RXk6eBA=="
+  "signature": "FliCOyreH6s9G/h7epv1xJW1jF8AAYQ8YcE5XxlKBrMaQosvPu1U4rX/PZRRuQ0g6KGGt8oEwP6AzErsflgbCA=="
 }
