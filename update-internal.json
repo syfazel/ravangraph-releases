@@ -2,21 +2,21 @@
   "schema": 1,
   "status": "available",
   "channel": "internal",
-  "version_code": 423,
-  "version_name": "4.6.0-test",
-  "min_supported_code": 423,
+  "version_code": 424,
+  "version_name": "4.7.0-test",
+  "min_supported_code": 424,
   "mandatory": true,
-  "published_at": "2026-12-15T21:45:00+03:30",
+  "published_at": "2026-12-15T21:55:00+03:30",
   "apk_urls": [
-    "https://github.com/syfazel/ravangraph-releases/releases/download/v4.6.0-test/RavanGraph-4.6.0-test.apk"
+    "https://github.com/syfazel/ravangraph-releases/releases/download/v4.7.0-test/RavanGraph-4.7.0-test.apk"
   ],
-  "apk_size": 27470568,
-  "apk_sha256": "936830fbe88d5b2d0ca42e110786a22d22ec33f299beccca5493080d5389e284",
+  "apk_size": 27487133,
+  "apk_sha256": "5ebfe943a50847f30693ac3f04254c0562980050b1788700798af807a2db06f1",
   "notes_fa": [
-    "اطلاعات بهتر مشتری برای تحلیل: مدل گوشی و نسخه اندروید و نوع اتصال و شمارش استفاده از بخش‌های برنامه، بدون نام و رمز و بدون محتوای مطالعه و با کلید خاموش کردن در تنظیمات",
-    "موقعیت دقیق فقط با اجازه شما و فقط وقتی برنامه باز است؛ رد کردن اجازه هیچ بخشی را قفل نمی‌کند",
+    "گزارش مشکل از داخل برنامه: دکمه گزارش مشکل در تنظیمات و ارسال خودکار خطای نصب و خطاهای مهم با نسخه برنامه و مدل گوشی، بدون اسکرین‌شات و بدون محتوای مطالعه",
+    "اطلاعات بهتر مشتری و موقعیت دقیق فقط با اجازه شما، با کلید خاموش کردن در تنظیمات",
     "آپدیت خودکار اجباری هنگام باز شدن اپ و حفظ داده مطالعه و پیش‌نویس آزمون"
   ],
   "key_id": "dcfe96b41b0ef8cb",
-  "signature": "GXa7s15mq6TIWPjudncL0xqO050S/W+kNoPP8MgSSDp9RBZLXQoKsQ2sDptKMLwkWoXjj0YQ6v27zWyEQ0DfDQ=="
+  "signature": "dohEt713kIlSDIr3qWIIA1vJAJ4BzMMjbv/rVXwvGkP/4WZQxzVP5g/BOww7c9KjKvGDWlhlL27ic5oQ/yJ7BA=="
 }
