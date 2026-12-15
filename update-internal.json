@@ -2,22 +2,22 @@
   "schema": 1,
   "status": "available",
   "channel": "internal",
-  "version_code": 416,
-  "version_name": "4.1.1-test",
-  "min_supported_code": 416,
+  "version_code": 417,
+  "version_name": "4.1.2-test",
+  "min_supported_code": 417,
   "mandatory": true,
-  "published_at": "2026-12-15T13:46:57+03:30",
+  "published_at": "2026-12-15T14:01:06+03:30",
   "apk_urls": [
-    "https://github.com/syfazel/ravangraph-releases/releases/download/v4.1.1-test/RavanGraph-4.1.1-test.apk"
+    "https://github.com/syfazel/ravangraph-releases/releases/download/v4.1.2-test/RavanGraph-4.1.2-test.apk"
   ],
-  "apk_size": 27429415,
-  "apk_sha256": "b58d1df4cf3ec0adf91db6dce7814e1b19721cb7f85e8fa32487ccb6c6937830",
+  "apk_size": 27433511,
+  "apk_sha256": "0f69fb755034364bed587e0826a28272868a588cad08c1d7fd4e96ebce748cc6",
   "notes_fa": [
-    "بررسی آپدیت هنگام باز شدن و بازگشت به اپ",
-    "صفحهٔ آپدیت لازم برای نسخه‌های قدیمی، بدون امکان رد کردن",
-    "تلاش دوبارهٔ دانلود هنگام قطع اینترنت و حفظ داده و پیش‌نویس آزمون",
-    "پاسخ آشکار و پنهان برای خودسنجی در خواندن سؤال"
+    "دانلود و آماده‌سازی آپدیت لازم به صورت خودکار هنگام باز شدن اپ",
+    "نمایش کد و پیام واقعی اندروید اگر نصب رد شود",
+    "تلاش دوباره نصب و نصب با مرورگر اگر نصب درون‌اپ رد شود",
+    "حفظ داده مطالعه و پیش‌نویس آزمون"
   ],
   "key_id": "dcfe96b41b0ef8cb",
-  "signature": "VrEE/kcJtXeD7XpnJA1DbZNSOM1Ra8neBVSA5nsA7lB7mAWWB51lvEDgWy981oarzxlkTW+yu+oshcQjp6TbCw=="
+  "signature": "ziQ/V1fQ6yNaE+d4nEKQcI5KcGcOs6OP0fb79fuRRjH9JPIjbYH2QxRe29fzx7xfC/mVoLcKqNKyJRnONn+aDA=="
 }
