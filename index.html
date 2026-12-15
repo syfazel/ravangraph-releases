@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>روان‌گراف | نصب</title>
-<meta name="description" content="صفحهٔ نصب روان‌گراف، اپ گرافیکی بانک سؤال‌های دکتری روان‌شناسی ۱. نسخهٔ ۴ در حال ساخت است.">
+<meta name="description" content="صفحهٔ نصب روان‌گراف: بانک ۸۳۰ سؤال دکتری روانشناسی شخصیت و روان‌درمانی از ۱۵ دوره ۱۳۹۱ تا ۱۴۰۵، با جست‌وجوی فارسی، خوشه‌های سؤال‌های تکراری، آزمون زمان‌دار و آپدیت درون‌اپ.">
 <style>
   :root{
     --ink:#17352a; --ink-soft:#3c5f50; --muted:#6b8578;
@@ -51,9 +51,9 @@
     box-shadow:0 0 0 0 rgba(46,158,107,.45); animation:pulse 2.4s infinite}
   @keyframes pulse{70%{box-shadow:0 0 0 11px rgba(46,158,107,0)}100%{box-shadow:0 0 0 0 rgba(46,158,107,0)}}
   .download{margin-top:26px; display:flex; flex-direction:column; align-items:center; gap:10px}
-  button.dl{
+  a.dl{
     font:inherit; font-weight:800; font-size:1.12rem; color:#fff; border:0;
-    padding:15px 46px; border-radius:999px; cursor:not-allowed; opacity:.55;
+    padding:15px 46px; border-radius:999px; display:inline-block;
     background:linear-gradient(140deg,#35b57c,var(--green-deep));
     box-shadow:0 12px 28px rgba(28,122,78,.35), inset 0 1px 0 rgba(255,255,255,.5);
   }
@@ -145,48 +145,64 @@
     </div>
     <h1>روان‌گراف</h1>
     <div class="latin">RAVANGRAPH</div>
-    <p class="tagline">اپ گرافیکی بانک سؤال‌های دکتری روان‌شناسی ۱؛ نظریه‌های شخصیت و
-      روان‌درمانی، پانزده سال ۱۳۹۱ تا ۱۴۰۵، روی نقشهٔ سبز و شیشهٔ آبنباتی.</p>
-    <div class="status"><span class="pulse"></span> نسخهٔ ۴ در حال ساخت است</div>
+    <p class="tagline">بانک ۸۳۰ سؤال دکتری روانشناسی شخصیت و روان‌درمانی از ۱۵ دورهٔ
+      ۱۳۹۱ تا ۱۴۰۵، با جست‌وجوی فارسی و فیلتر سال و نظریه‌پرداز و برچسب، خوشه‌های
+      سؤال‌های تکراری و نزدیک، آزمون زمان‌دار و آپدیت درون‌اپ.</p>
+    <div class="status"><span class="pulse"></span> نسخهٔ 4.0.14 منتشر شده است</div>
     <div class="download">
-      <button class="dl" type="button" disabled aria-disabled="true">دانلود نسخهٔ ۴</button>
-      <p class="dl-note">هنوز نسخه‌ای منتشر نشده است؛ دکمهٔ دانلود با انتشار اولین نسخهٔ ۴
-        در همین صفحه فعال می‌شود. همین لینک ثابت می‌ماند.</p>
+      <a class="dl" href="https://github.com/syfazel/ravangraph-releases/releases/download/v4.0.14-test/RavanGraph-4.0.14-test.apk">دانلود روان‌گراف 4.0.14</a>
+      <p class="dl-note">اندروید، فقط پردازندهٔ arm64؛ حجم ۲۷٫۴ مگابایت؛
+        انتشار ۱۵ دسامبر ۲۰۲۶. همین لینک ثابت می‌ماند و آپدیت‌های بعدی از داخل خود اپ می‌رسند.</p>
+      <img src="qr-install.svg" width="132" height="132" alt="کد QR صفحهٔ نصب روان‌گراف">
+      <p class="dl-note">کد QR همین صفحهٔ نصب است؛ با دوربین گوشی اسکنش کن.</p>
     </div>
   </header>
 
   <section class="glass">
     <h2><span class="node"></span>داخل روان‌گراف چه هست؟</h2>
     <div class="grid">
-      <div class="card"><h3>خانه و نقشهٔ تسلط</h3>
-        <p>وضعیت مطالعهٔ هر پانزده سال روی نقشهٔ سبز، در یک نگاه.</p></div>
-      <div class="card"><h3>سؤال‌ها و جست‌وجو</h3>
-        <p>۸۳۰ سؤال با فیلتر سال و برچسب و نظریه‌پرداز و مرتب‌سازی هوشمند.</p></div>
-      <div class="card"><h3>تکرارها و گراف خوشه‌ها</h3>
-        <p>۳۵۲ خوشهٔ تکرار عینی و نزدیک و هم‌موضوع، به‌صورت گراف گره و یال.</p></div>
+      <div class="card"><h3>بانک سؤال‌ها</h3>
+        <p>۸۳۰ سؤال دکتری روانشناسی شخصیت و روان‌درمانی از ۱۵ دورهٔ ۱۳۹۱ تا ۱۴۰۵.</p></div>
+      <div class="card"><h3>جست‌وجو و فیلتر</h3>
+        <p>جست‌وجوی فارسی و فیلتر سال و نظریه‌پرداز و برچسب.</p></div>
+      <div class="card"><h3>خوشه‌های تکرار</h3>
+        <p>۳۵۲ خوشه از سؤال‌های تکراری و نزدیک و هم‌موضوع.</p></div>
       <div class="card"><h3>آزمون و نتیجه</h3>
-        <p>آزمون کامل با ریتم پاسخ‌گویی، نقشهٔ نقطهٔ ضعف و تاریخچه.</p></div>
+        <p>آزمون زمان‌دار با پیش‌نویس و بازیابی، نتیجه و تحلیل، نشانه و یادداشت و
+          غلط‌ها و تاریخچه و تسلط.</p></div>
+      <div class="card"><h3>کار آفلاین</h3>
+        <p>مطالعه و آزمون بدون اینترنت؛ دادهٔ مطالعه روی خود گوشی می‌ماند.</p></div>
+      <div class="card"><h3>آپدیت درون‌اپ</h3>
+        <p>بررسی و دانلود ادامه‌پذیر و راستی‌آزمایی نسخهٔ تازه از داخل اپ، و بستهٔ
+          محتوای امضاشده برای آپدیت سبک داده.</p></div>
     </div>
   </section>
 
   <section class="glass">
     <h2><span class="node"></span>نصب و آپدیت چطور انجام می‌شود؟</h2>
     <ol class="steps">
-      <li>وقتی نسخهٔ ۴ منتشر شد، از همین صفحه دکمهٔ <b>دانلود</b> را می‌زنی؛ فقط یک بار.</li>
+      <li>از همین صفحه دکمهٔ <b>دانلود روان‌گراف 4.0.14</b> را می‌زنی؛ فقط یک بار.</li>
       <li>اندروید برای نصب اپ بیرون از گوگل‌پلی اجازه می‌خواهد؛ در تنظیمات گوشی
         <b>«اجازهٔ نصب از این مرورگر»</b> را روشن می‌کنی و نصب را تأیید می‌کنی.</li>
       <li>از آن به بعد آپدیت‌ها <b>از داخل خود اپ</b> می‌رسند: اپ نسخهٔ تازه را پیدا و
         دانلود و بررسی می‌کند و تو فقط یک بار نصب را تأیید می‌کنی. لینک تازه‌ای لازم نیست.</li>
     </ol>
-    <p>هر نسخه اول روی گوشی سازنده آزموده می‌شود و بعد به حلقهٔ نصب حداکثر ده‌نفره می‌رسد.</p>
+    <p>بررسی نسخهٔ تازه و دانلود ادامه‌پذیر و راستی‌آزمایی امضا و هش خودکار انجام
+      می‌شود و در نصب فقط یک تأیید نهایی در اندروید می‌ماند.</p>
   </section>
 
   <section class="glass">
     <h2><span class="node"></span>تغییرات نسخه‌ها</h2>
-    <div class="changelog-empty">هنوز نسخه‌ای منتشر نشده است؛ تغییرات هر نسخه با شماره و
-      تاریخ و حجم و هش SHA-256 همین‌جا و در
-      <a href="https://github.com/syfazel/ravangraph-releases/releases">صفحهٔ ریلیزهای گیت‌هاب</a>
-      ثبت می‌شود.</div>
+    <div class="card">
+      <h3>نسخهٔ 4.0.14 — ۱۵ دسامبر ۲۰۲۶</h3>
+      <p>بانک ۸۳۰ سؤال و ۳۵۲ خوشه، جست‌وجوی فارسی و فیلترها، آزمون زمان‌دار با
+        پیش‌نویس و بازیابی و نتیجه و تحلیل، نشانه و یادداشت و غلط‌ها و تاریخچه و
+        تسلط، کار آفلاین، آپدیت درون‌اپ و بستهٔ محتوای امضاشده.</p>
+      <p>حجم فایل: ۲۷٬۴۱۷٬۱۲۷ بایت<br>
+        هش SHA-256: <code>3beb2be0f7de39ba955d174598f9dc0a86b2cd3d3a069ae6be271051df4b2de3</code></p>
+      <p><a href="https://github.com/syfazel/ravangraph-releases/releases/tag/v4.0.14-test">صفحهٔ این نسخه در گیت‌هاب</a> ·
+        <a href="https://github.com/syfazel/ravangraph-releases/releases">همهٔ نسخه‌ها</a></p>
+    </div>
   </section>
 
   <section class="glass">
@@ -201,7 +217,7 @@
   </section>
 
   <footer>
-    <div>روان‌گراف؛ ساخته‌شده با دقت، برای مطالعه‌ای آرام و عمیق.</div>
+    <div>روان‌گراف؛ بانک سؤال‌های دکتری روانشناسی شخصیت و روان‌درمانی.</div>
     <div class="sig">by yasin fazel</div>
   </footer>
 

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "kind": "ravangraph-content-pointer",
+  "status": "available",
+  "channel": "stable",
+  "content_version": 1,
+  "content_version_name": "content-1",
+  "min_app_version_code": 400,
+  "max_app_version_code": null,
+  "published_at": "2026-12-15T12:45:10+03:30",
+  "package_urls": [
+    "https://github.com/syfazel/ravangraph-releases/releases/download/content-v1/content-1-stable.rgcontent.zip"
+  ],
+  "package_size": 103319,
+  "package_sha256": "f86fa50a5d310dca11078875d1eb0c2506d98cf7651b9fd0efb2cf24ad272227",
+  "notes_fa": [
+    "اشاره‌گر محتوای پایدار ۱"
+  ],
+  "key_id": "dcfe96b41b0ef8cb",
+  "signature": "FGsBwX05B+87bID9lnFRtpSB+Ds0DK1HoTLWf0g/jWjx0kGkiGAhmw56ZYfNHRZfvSsT6SqzOEyjqLbW+VG6CQ=="
+}

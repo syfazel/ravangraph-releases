@@ -1,18 +1,23 @@
 {
   "schema": 1,
-  "status": "no_release",
+  "status": "available",
   "channel": "internal",
-  "version_code": 0,
-  "version_name": null,
-  "min_supported_code": 0,
+  "version_code": 414,
+  "version_name": "4.0.14-test",
+  "min_supported_code": 400,
   "mandatory": false,
-  "published_at": "2026-12-15T09:58:23+03:30",
-  "apk_urls": [],
-  "apk_size": 0,
-  "apk_sha256": null,
+  "published_at": "2026-12-15T12:45:10+03:30",
+  "apk_urls": [
+    "https://github.com/syfazel/ravangraph-releases/releases/download/v4.0.14-test/RavanGraph-4.0.14-test.apk"
+  ],
+  "apk_size": 27417127,
+  "apk_sha256": "3beb2be0f7de39ba955d174598f9dc0a86b2cd3d3a069ae6be271051df4b2de3",
   "notes_fa": [
-    "نسخه ۴ روان‌گراف در حال ساخت است؛ هنوز نسخه‌ای در کانال داخلی منتشر نشده است."
+    "بانک ۸۳۰ سؤال دکتری روانشناسی شخصیت و روان‌درمانی از ۱۵ دوره ۱۳۹۱ تا ۱۴۰۵",
+    "جست‌وجوی فارسی و فیلتر سال و نظریه‌پرداز و برچسب و خوشه‌های سؤال‌های تکراری و نزدیک",
+    "آزمون زمان‌دار با پیش‌نویس و بازیابی و نتیجه و تحلیل و نشانه و یادداشت و غلط‌ها و تاریخچه و تسلط",
+    "کار آفلاین و آپدیت درون‌اپ و بسته محتوای امضاشده"
   ],
   "key_id": "dcfe96b41b0ef8cb",
-  "signature": "UZwKfIGijN+sn1kDHKvj9DRDmzdR5pQfxrwfKtSaKWJzP2njDMrUZ+wicmHmKGmZVjt5WYiUxj7fmG1nnOoYBw=="
+  "signature": "U20u6PUSH3+sFk065Hti4MR7c3YCEfGpLIK33DEPog0WolyycW9SjqcCuGSRjJ+aH303uxpoJYPoKek7cGXJBQ=="
 }
