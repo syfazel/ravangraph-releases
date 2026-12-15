@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "status": "no_release",
+  "channel": "internal",
+  "version_code": 0,
+  "version_name": null,
+  "min_supported_code": 0,
+  "mandatory": false,
+  "published_at": "2026-12-15T09:58:23+03:30",
+  "apk_urls": [],
+  "apk_size": 0,
+  "apk_sha256": null,
+  "notes_fa": [
+    "نسخه ۴ روان‌گراف در حال ساخت است؛ هنوز نسخه‌ای در کانال داخلی منتشر نشده است."
+  ],
+  "key_id": "dcfe96b41b0ef8cb",
+  "signature": "UZwKfIGijN+sn1kDHKvj9DRDmzdR5pQfxrwfKtSaKWJzP2njDMrUZ+wicmHmKGmZVjt5WYiUxj7fmG1nnOoYBw=="
+}

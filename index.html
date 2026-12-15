@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>روان‌گراف | نصب</title>
+<meta name="description" content="صفحهٔ نصب روان‌گراف، اپ گرافیکی بانک سؤال‌های دکتری روان‌شناسی ۱. نسخهٔ ۴ در حال ساخت است.">
+<style>
+  :root{
+    --ink:#17352a; --ink-soft:#3c5f50; --muted:#6b8578;
+    --green:#2e9e6b; --green-deep:#1c7a4e; --mint:#bfe8d2; --sky:#bfe0f2;
+    --glass:rgba(255,255,255,.62); --glass-strong:rgba(255,255,255,.82);
+    --line:rgba(28,122,78,.18); --shadow:0 18px 50px rgba(23,80,55,.16);
+    --radius:26px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; color:var(--ink); line-height:1.9;
+    font-family:"Vazirmatn",Tahoma,"Segoe UI",system-ui,sans-serif;
+    background:
+      radial-gradient(1100px 620px at 85% -10%, #dff5e6 0%, transparent 60%),
+      radial-gradient(900px 560px at -10% 30%, #e3f1fb 0%, transparent 55%),
+      linear-gradient(160deg,#f4fbf4 0%,#eaf6ec 45%,#eef7f1 100%);
+    min-height:100vh; overflow-x:hidden;
+  }
+  .map{position:fixed; inset:0; z-index:0; pointer-events:none; opacity:.55}
+  .wrap{position:relative; z-index:1; max-width:880px; margin:0 auto; padding:28px 18px 56px}
+  .glass{
+    background:linear-gradient(150deg,var(--glass-strong),var(--glass));
+    border:1px solid var(--line); border-radius:var(--radius);
+    box-shadow:var(--shadow); backdrop-filter:blur(14px) saturate(1.25);
+    -webkit-backdrop-filter:blur(14px) saturate(1.25);
+    position:relative; overflow:hidden;
+  }
+  .glass::before{
+    content:""; position:absolute; inset:0; pointer-events:none;
+    background:linear-gradient(115deg,rgba(255,255,255,.55) 0%,transparent 42%);
+  }
+  header.hero{padding:44px 34px 36px; text-align:center; margin-top:18px}
+  .psi-wrap{display:flex; justify-content:center; margin-bottom:6px}
+  h1{margin:4px 0 2px; font-size:clamp(2rem,6vw,3rem); font-weight:800; letter-spacing:-.5px}
+  .latin{color:var(--muted); font-size:.95rem; letter-spacing:3px; direction:ltr}
+  .tagline{color:var(--ink-soft); font-size:1.08rem; margin:14px auto 0; max-width:620px}
+  .status{
+    display:inline-flex; align-items:center; gap:9px; margin-top:22px;
+    padding:7px 18px; border-radius:999px; font-weight:700; color:var(--green-deep);
+    background:rgba(46,158,107,.12); border:1px solid rgba(46,158,107,.35);
+  }
+  .pulse{width:10px;height:10px;border-radius:50%;background:var(--green);
+    box-shadow:0 0 0 0 rgba(46,158,107,.45); animation:pulse 2.4s infinite}
+  @keyframes pulse{70%{box-shadow:0 0 0 11px rgba(46,158,107,0)}100%{box-shadow:0 0 0 0 rgba(46,158,107,0)}}
+  .download{margin-top:26px; display:flex; flex-direction:column; align-items:center; gap:10px}
+  button.dl{
+    font:inherit; font-weight:800; font-size:1.12rem; color:#fff; border:0;
+    padding:15px 46px; border-radius:999px; cursor:not-allowed; opacity:.55;
+    background:linear-gradient(140deg,#35b57c,var(--green-deep));
+    box-shadow:0 12px 28px rgba(28,122,78,.35), inset 0 1px 0 rgba(255,255,255,.5);
+  }
+  .dl-note{color:var(--muted); font-size:.93rem; margin:0}
+  section{padding:28px 32px; margin-top:22px}
+  h2{margin:0 0 12px; font-size:1.35rem; font-weight:800; display:flex; align-items:center; gap:10px}
+  h2 .node{width:12px;height:12px;border-radius:50%;flex:none;
+    background:radial-gradient(circle at 35% 35%,#d9ffe9,var(--green) 65%);
+    box-shadow:0 0 0 4px rgba(46,158,107,.18)}
+  p{margin:8px 0; color:var(--ink-soft)}
+  .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:14px; margin-top:14px}
+  .card{padding:18px 20px; border-radius:20px; background:rgba(255,255,255,.55);
+    border:1px solid var(--line)}
+  .card h3{margin:0 0 6px; font-size:1.02rem}
+  .card p{margin:0; font-size:.95rem}
+  ol.steps{margin:10px 0 4px; padding-inline-start:24px; color:var(--ink-soft)}
+  ol.steps li{margin:7px 0}
+  ol.steps b{color:var(--ink)}
+  .changelog-empty{border:1.5px dashed rgba(28,122,78,.35); border-radius:18px;
+    padding:16px 20px; color:var(--muted); background:rgba(255,255,255,.4)}
+  code{direction:ltr; unicode-bidi:embed; font-family:ui-monospace,Consolas,monospace;
+    font-size:.86em; background:rgba(28,122,78,.1); padding:1px 7px; border-radius:8px}
+  a{color:var(--green-deep); font-weight:700; text-decoration:none}
+  a:hover{text-decoration:underline}
+  footer{text-align:center; color:var(--muted); margin-top:34px; font-size:.93rem}
+  footer .sig{direction:ltr; letter-spacing:1px}
+  @media (prefers-reduced-motion:reduce){
+    .pulse{animation:none} html{scroll-behavior:auto}
+  }
+  @media (max-width:560px){
+    header.hero{padding:34px 20px 28px} section{padding:22px 20px}
+  }
+</style>
+</head>
+<body>
+
+<svg class="map" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <g fill="none" stroke="#2e9e6b" stroke-opacity=".16" stroke-width="1.6">
+    <path d="M-60 720 C 260 620, 420 820, 760 700 S 1240 560, 1520 660"/>
+    <path d="M-60 640 C 280 540, 460 740, 800 620 S 1260 480, 1520 580"/>
+    <path d="M-60 560 C 300 460, 500 660, 840 540 S 1280 400, 1520 500"/>
+    <path d="M-60 250 C 320 150, 560 330, 920 220 S 1300 110, 1520 190"/>
+    <path d="M-60 170 C 340 80, 600 250, 960 150 S 1320 50, 1520 120"/>
+  </g>
+  <g stroke="#1c7a4e" stroke-opacity=".28" stroke-width="1.4">
+    <line x1="210" y1="180" x2="430" y2="300"/><line x1="430" y1="300" x2="700" y2="210"/>
+    <line x1="700" y1="210" x2="980" y2="330"/><line x1="980" y1="330" x2="1230" y2="190"/>
+    <line x1="300" y1="680" x2="620" y2="600"/><line x1="620" y1="600" x2="940" y2="700"/>
+    <line x1="940" y1="700" x2="1210" y2="590"/>
+  </g>
+  <g fill="#2e9e6b">
+    <circle cx="210" cy="180" r="6" fill-opacity=".5"/><circle cx="430" cy="300" r="8" fill-opacity=".65"/>
+    <circle cx="700" cy="210" r="6" fill-opacity=".5"/><circle cx="980" cy="330" r="8" fill-opacity=".65"/>
+    <circle cx="1230" cy="190" r="6" fill-opacity=".5"/><circle cx="300" cy="680" r="7" fill-opacity=".55"/>
+    <circle cx="620" cy="600" r="9" fill-opacity=".7"/><circle cx="940" cy="700" r="7" fill-opacity=".55"/>
+    <circle cx="1210" cy="590" r="6" fill-opacity=".5"/>
+  </g>
+</svg>
+
+<div class="wrap">
+
+  <header class="glass hero">
+    <div class="psi-wrap" aria-hidden="true">
+      <svg width="132" height="132" viewBox="0 0 132 132">
+        <defs>
+          <radialGradient id="core" cx="38%" cy="34%" r="75%">
+            <stop offset="0%" stop-color="#eafff2"/><stop offset="45%" stop-color="#7fd8ab"/>
+            <stop offset="100%" stop-color="#1c7a4e"/>
+          </radialGradient>
+          <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#2e9e6b"/><stop offset="100%" stop-color="#7db8dd"/>
+          </linearGradient>
+        </defs>
+        <ellipse cx="66" cy="66" rx="58" ry="24" fill="none" stroke="url(#ring)"
+                 stroke-width="1.6" stroke-opacity=".55" transform="rotate(-18 66 66)"/>
+        <ellipse cx="66" cy="66" rx="58" ry="24" fill="none" stroke="url(#ring)"
+                 stroke-width="1.2" stroke-opacity=".35" transform="rotate(24 66 66)"/>
+        <g stroke="#1c7a4e" stroke-opacity=".45" stroke-width="1.5">
+          <line x1="66" y1="66" x2="26" y2="34"/><line x1="66" y1="66" x2="106" y2="34"/>
+          <line x1="66" y1="66" x2="66" y2="112"/><line x1="26" y1="34" x2="66" y2="26"/>
+          <line x1="106" y1="34" x2="66" y2="26"/>
+        </g>
+        <circle cx="66" cy="66" r="21" fill="url(#core)"/>
+        <text x="66" y="76" text-anchor="middle" font-size="30" font-weight="700"
+              fill="#ffffff" font-family="Georgia,serif">Ψ</text>
+        <circle cx="26" cy="34" r="6" fill="#35b57c"/><circle cx="106" cy="34" r="6" fill="#35b57c"/>
+        <circle cx="66" cy="26" r="5" fill="#7db8dd"/><circle cx="66" cy="112" r="6" fill="#35b57c"/>
+      </svg>
+    </div>
+    <h1>روان‌گراف</h1>
+    <div class="latin">RAVANGRAPH</div>
+    <p class="tagline">اپ گرافیکی بانک سؤال‌های دکتری روان‌شناسی ۱؛ نظریه‌های شخصیت و
+      روان‌درمانی، پانزده سال ۱۳۹۱ تا ۱۴۰۵، روی نقشهٔ سبز و شیشهٔ آبنباتی.</p>
+    <div class="status"><span class="pulse"></span> نسخهٔ ۴ در حال ساخت است</div>
+    <div class="download">
+      <button class="dl" type="button" disabled aria-disabled="true">دانلود نسخهٔ ۴</button>
+      <p class="dl-note">هنوز نسخه‌ای منتشر نشده است؛ دکمهٔ دانلود با انتشار اولین نسخهٔ ۴
+        در همین صفحه فعال می‌شود. همین لینک ثابت می‌ماند.</p>
+    </div>
+  </header>
+
+  <section class="glass">
+    <h2><span class="node"></span>داخل روان‌گراف چه هست؟</h2>
+    <div class="grid">
+      <div class="card"><h3>خانه و نقشهٔ تسلط</h3>
+        <p>وضعیت مطالعهٔ هر پانزده سال روی نقشهٔ سبز، در یک نگاه.</p></div>
+      <div class="card"><h3>سؤال‌ها و جست‌وجو</h3>
+        <p>۸۳۰ سؤال با فیلتر سال و برچسب و نظریه‌پرداز و مرتب‌سازی هوشمند.</p></div>
+      <div class="card"><h3>تکرارها و گراف خوشه‌ها</h3>
+        <p>۳۵۲ خوشهٔ تکرار عینی و نزدیک و هم‌موضوع، به‌صورت گراف گره و یال.</p></div>
+      <div class="card"><h3>آزمون و نتیجه</h3>
+        <p>آزمون کامل با ریتم پاسخ‌گویی، نقشهٔ نقطهٔ ضعف و تاریخچه.</p></div>
+    </div>
+  </section>
+
+  <section class="glass">
+    <h2><span class="node"></span>نصب و آپدیت چطور انجام می‌شود؟</h2>
+    <ol class="steps">
+      <li>وقتی نسخهٔ ۴ منتشر شد، از همین صفحه دکمهٔ <b>دانلود</b> را می‌زنی؛ فقط یک بار.</li>
+      <li>اندروید برای نصب اپ بیرون از گوگل‌پلی اجازه می‌خواهد؛ در تنظیمات گوشی
+        <b>«اجازهٔ نصب از این مرورگر»</b> را روشن می‌کنی و نصب را تأیید می‌کنی.</li>
+      <li>از آن به بعد آپدیت‌ها <b>از داخل خود اپ</b> می‌رسند: اپ نسخهٔ تازه را پیدا و
+        دانلود و بررسی می‌کند و تو فقط یک بار نصب را تأیید می‌کنی. لینک تازه‌ای لازم نیست.</li>
+    </ol>
+    <p>هر نسخه اول روی گوشی سازنده آزموده می‌شود و بعد به حلقهٔ نصب حداکثر ده‌نفره می‌رسد.</p>
+  </section>
+
+  <section class="glass">
+    <h2><span class="node"></span>تغییرات نسخه‌ها</h2>
+    <div class="changelog-empty">هنوز نسخه‌ای منتشر نشده است؛ تغییرات هر نسخه با شماره و
+      تاریخ و حجم و هش SHA-256 همین‌جا و در
+      <a href="https://github.com/syfazel/ravangraph-releases/releases">صفحهٔ ریلیزهای گیت‌هاب</a>
+      ثبت می‌شود.</div>
+  </section>
+
+  <section class="glass">
+    <h2><span class="node"></span>حریم خصوصی و امنیت آپدیت</h2>
+    <p>بدون حساب کاربری، بدون ردیابی و بدون سرور اختصاصی؛ دادهٔ مطالعه روی خود گوشی
+      می‌ماند و بررسی آپدیت فقط خواندن یک فایل مانیفست از گیت‌هاب است.</p>
+    <p>مانیفست هر کانال با امضای دیجیتال <code>Ed25519</code> منتشر می‌شود و اپ پیش از
+      دانلود امضا و پس از دانلود هش <code>SHA-256</code> فایل را بررسی می‌کند:
+      <a href="update-stable.json">مانیفست کانال پایدار</a> ·
+      <a href="update-internal.json">مانیفست کانال داخلی</a> ·
+      <a href="manifest-signing-public-key.json">کلید عمومی</a></p>
+  </section>
+
+  <footer>
+    <div>روان‌گراف؛ ساخته‌شده با دقت، برای مطالعه‌ای آرام و عمیق.</div>
+    <div class="sig">by yasin fazel</div>
+  </footer>
+
+</div>
+</body>
+</html>

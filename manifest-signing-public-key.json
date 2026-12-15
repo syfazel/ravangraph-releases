@@ -1,0 +1,7 @@
+{
+  "algorithm": "Ed25519",
+  "key_id": "dcfe96b41b0ef8cb",
+  "public_key_base64": "4xZw+Bp+fxzWKRMpI8liUcIJpJnaprKjMB7B7zEZxDs=",
+  "public_key_hex": "e31670f81a7e7f1cd629132923c96251c209a499daa6b2a3301ec1ef3119c43b",
+  "purpose": "RavanGraph update-manifest signature verification"
+}
