@@ -2,20 +2,21 @@
   "schema": 1,
   "status": "available",
   "channel": "stable",
-  "version_code": 419,
-  "version_name": "4.2.1-test",
-  "min_supported_code": 419,
+  "version_code": 420,
+  "version_name": "4.3.0-test",
+  "min_supported_code": 420,
   "mandatory": true,
-  "published_at": "2026-12-15T14:29:11+03:30",
+  "published_at": "2026-12-15T16:26:04+03:30",
   "apk_urls": [
-    "https://github.com/syfazel/ravangraph-releases/releases/download/v4.2.1-test/RavanGraph-4.2.1-test.apk"
+    "https://github.com/syfazel/ravangraph-releases/releases/download/v4.3.0-test/RavanGraph-4.3.0-test.apk"
   ],
-  "apk_size": 27433511,
-  "apk_sha256": "29fcffd4c47ff0b4c3250f2412baae6f20affba5f0d6d7d829eca5fc879b0be6",
+  "apk_size": 27441703,
+  "apk_sha256": "5632424678d3d36d63c2f368acf877f313734c3851a4a6813d2167350f89a07f",
   "notes_fa": [
-    "اصلاح نصب آپدیت از داخل اپ: جریان نوشتن فایل پیش از ثبت نصب بسته می‌شود",
-    "آپدیت اجباری هنگام باز شدن اپ خودکار بررسی و دانلود می‌شود"
+    "اصلاح تنظیم آزمون: انتخاب منبع و سال مشخص و دامنه و تعداد و زمان حالا واقعاً اعمال می‌شود",
+    "منبع نظریه‌پرداز مشخص و سؤال‌های خوشه‌ای و شمارش زنده سؤال‌های موجود و پیام روشن حالت خالی",
+    "منطق ساخت آزمون تمیز شد: بدون سؤال تکراری، محدود شدن تعداد به سؤال موجود و ترتیب دفترچه درست"
   ],
   "key_id": "dcfe96b41b0ef8cb",
-  "signature": "f8PfsF2HxrMtGUhrlO7TP778cbpnW129AIumjAyxTIPCgcIWSYdMFi9mVbo2z2kcFH/RwJuNembGtQf8DnYpDA=="
+  "signature": "4C0N5uhMBsGGJ0gYZstnHVCIKSnEd9yZIKt8SQ2y0MbCNV3U8sk2R/a6B01kdVb2r/Tm3mXgcePUWTZPDdKcDw=="
 }
