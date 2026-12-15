@@ -2,24 +2,22 @@
   "schema": 1,
   "status": "available",
   "channel": "internal",
-  "version_code": 415,
-  "version_name": "4.1.0-test",
-  "min_supported_code": 415,
+  "version_code": 416,
+  "version_name": "4.1.1-test",
+  "min_supported_code": 416,
   "mandatory": true,
-  "published_at": "2026-12-15T13:40:37+03:30",
+  "published_at": "2026-12-15T13:46:57+03:30",
   "apk_urls": [
-    "https://github.com/syfazel/ravangraph-releases/releases/download/v4.1.0-test/RavanGraph-4.1.0-test.apk"
+    "https://github.com/syfazel/ravangraph-releases/releases/download/v4.1.1-test/RavanGraph-4.1.1-test.apk"
   ],
-  "apk_size": 27425319,
-  "apk_sha256": "33b4408c913a3e8ae5bad02eb3239f31ba63ded271bceb07dd29125f7cfacc11",
+  "apk_size": 27429415,
+  "apk_sha256": "b58d1df4cf3ec0adf91db6dce7814e1b19721cb7f85e8fa32487ccb6c6937830",
   "notes_fa": [
-    "پاسخ آشکار و پنهان برای خودسنجی در خواندن سؤال",
-    "گزینه‌های لمسی کامل و نمایش انتخاب تو و درست یا نادرست آن",
-    "نوار پیشرفت جای سؤال در خواندن",
-    "سؤال‌های نزدیک خوشه از داخل خواندن",
-    "یادداشت با وضعیت ذخیره و ذخیره آرام هنگام جابه‌جایی",
-    "برگشت به فهرست با حفظ جای اسکرول"
+    "بررسی آپدیت هنگام باز شدن و بازگشت به اپ",
+    "صفحهٔ آپدیت لازم برای نسخه‌های قدیمی، بدون امکان رد کردن",
+    "تلاش دوبارهٔ دانلود هنگام قطع اینترنت و حفظ داده و پیش‌نویس آزمون",
+    "پاسخ آشکار و پنهان برای خودسنجی در خواندن سؤال"
   ],
   "key_id": "dcfe96b41b0ef8cb",
-  "signature": "FBIGXylGhtGyo1IdyeG3fU8nFqAEXXn+JaqdYVS/2I7V8QgKefseKmp20THbE4avLZI8brgMlcw6NGqq/wBTCA=="
+  "signature": "VrEE/kcJtXeD7XpnJA1DbZNSOM1Ra8neBVSA5nsA7lB7mAWWB51lvEDgWy981oarzxlkTW+yu+oshcQjp6TbCw=="
 }
