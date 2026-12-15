@@ -2,20 +2,19 @@
   "schema": 1,
   "status": "available",
   "channel": "internal",
-  "version_code": 419,
-  "version_name": "4.2.1-test",
-  "min_supported_code": 419,
+  "version_code": 420,
+  "version_name": "4.3.0-test",
+  "min_supported_code": 420,
   "mandatory": true,
-  "published_at": "2026-12-15T14:29:46+03:30",
+  "published_at": "2026-12-15T16:26:35+03:30",
   "apk_urls": [
-    "https://github.com/syfazel/ravangraph-releases/releases/download/v4.2.1-test/RavanGraph-4.2.1-test.apk"
+    "https://github.com/syfazel/ravangraph-releases/releases/download/v4.3.0-test/RavanGraph-4.3.0-test.apk"
   ],
-  "apk_size": 27433511,
-  "apk_sha256": "29fcffd4c47ff0b4c3250f2412baae6f20affba5f0d6d7d829eca5fc879b0be6",
+  "apk_size": 27441703,
+  "apk_sha256": "5632424678d3d36d63c2f368acf877f313734c3851a4a6813d2167350f89a07f",
   "notes_fa": [
-    "اصلاح نصب آپدیت از داخل اپ: جریان نوشتن فایل پیش از ثبت نصب بسته می‌شود",
-    "آپدیت اجباری هنگام باز شدن اپ خودکار بررسی و دانلود می‌شود"
+    "اصلاح تنظیم آزمون و منطق ساخت آزمون"
   ],
   "key_id": "dcfe96b41b0ef8cb",
-  "signature": "i1BFUA9XeRoNUHy2sAbj2Kfo6nOgzjx92wg51wBNSyFKxLqCpisQVO2Ln/CEbTwnoYUwzgK1I0BnPdnx4+DuAQ=="
+  "signature": "/Zl2egVn+5LwoSDWhon7IQ8aNMi0//ezbwjsisT073DBn0KJnQK0pOjVzG1DCydcP8+9bD9cocrNxfNZwijOCQ=="
 }
