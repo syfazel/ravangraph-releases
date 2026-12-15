@@ -17,11 +17,11 @@
 
 **صفحهٔ نصب:** https://syfazel.github.io/ravangraph-releases/
 
-نسخهٔ فعلی **4.2.0** است (۱۵ دسامبر ۲۰۲۶، اندروید arm64، حجم ۲۷٫۴ مگابایت):
+نسخهٔ فعلی **4.2.1** است (۱۵ دسامبر ۲۰۲۶، اندروید arm64، حجم ۲۷٫۴ مگابایت):
 
-- دانلود مستقیم: https://github.com/syfazel/ravangraph-releases/releases/download/v4.2.0-test/RavanGraph-4.2.0-test.apk
-- صفحهٔ نسخه: https://github.com/syfazel/ravangraph-releases/releases/tag/v4.2.0-test
-- هش SHA-256 فایل: `607df633254d25171afee04b81d0a3dc59f6c2f7d057229205d3ffdc65e11391`
+- دانلود مستقیم: https://github.com/syfazel/ravangraph-releases/releases/download/v4.2.1-test/RavanGraph-4.2.1-test.apk
+- صفحهٔ نسخه: https://github.com/syfazel/ravangraph-releases/releases/tag/v4.2.1-test
+- هش SHA-256 فایل: `29fcffd4c47ff0b4c3250f2412baae6f20affba5f0d6d7d829eca5fc879b0be6`
 
 نصب فقط با همان یک لینک ثابت انجام می‌شود و آپدیت‌های بعدی از داخل خود اپ می‌رسند؛ لینک تازه‌ای دست‌به‌دست نمی‌شود. اندروید برای نصب اپ بیرون از گوگل‌پلی اجازه می‌خواهد؛ در تنظیمات گوشی «اجازهٔ نصب از این مرورگر» را روشن کن و نصب را تأیید کن.
 
