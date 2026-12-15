@@ -2,21 +2,21 @@
   "schema": 1,
   "status": "available",
   "channel": "stable",
-  "version_code": 420,
-  "version_name": "4.3.0-test",
-  "min_supported_code": 420,
+  "version_code": 421,
+  "version_name": "4.4.0-test",
+  "min_supported_code": 421,
   "mandatory": true,
-  "published_at": "2026-12-15T16:26:04+03:30",
+  "published_at": "2026-12-15T16:48:39+03:30",
   "apk_urls": [
-    "https://github.com/syfazel/ravangraph-releases/releases/download/v4.3.0-test/RavanGraph-4.3.0-test.apk"
+    "https://github.com/syfazel/ravangraph-releases/releases/download/v4.4.0-test/RavanGraph-4.4.0-test.apk"
   ],
-  "apk_size": 27441703,
-  "apk_sha256": "5632424678d3d36d63c2f368acf877f313734c3851a4a6813d2167350f89a07f",
+  "apk_size": 27454184,
+  "apk_sha256": "d48ce08358f28ecbb09a7a3fb03b523b10ab2e04473c012cf1a376ce8442eb15",
   "notes_fa": [
-    "اصلاح تنظیم آزمون: انتخاب منبع و سال مشخص و دامنه و تعداد و زمان حالا واقعاً اعمال می‌شود",
-    "منبع نظریه‌پرداز مشخص و سؤال‌های خوشه‌ای و شمارش زنده سؤال‌های موجود و پیام روشن حالت خالی",
-    "منطق ساخت آزمون تمیز شد: بدون سؤال تکراری، محدود شدن تعداد به سؤال موجود و ترتیب دفترچه درست"
+    "تحلیل مشتری بدون نام و رمز: هنگام اتصال به اینترنت شناسه نصب ناشناس این دستگاه، آی‌پی اتصال و نسخه اپ برای تحلیل مشتری ارسال می‌شود؛ نام و رمز و شماره و محتوای مطالعه ارسال نمی‌شود و در تنظیمات کلید خاموش کردن دارد",
+    "اصلاح نمایش نسخه داخل اپ و اسکن کامل کد برنامه",
+    "آپدیت اجباری خودکار داخل اپ با فقط یک تأیید نهایی اندروید"
   ],
   "key_id": "dcfe96b41b0ef8cb",
-  "signature": "4C0N5uhMBsGGJ0gYZstnHVCIKSnEd9yZIKt8SQ2y0MbCNV3U8sk2R/a6B01kdVb2r/Tm3mXgcePUWTZPDdKcDw=="
+  "signature": "8avl2+Sttb8HCc2q+6HYYUKHijIAReUCbxajFtZadDi5idZTdUO9LX79WjBBZKxptg4xCWBjhawi0pp1UVgtBA=="
 }
