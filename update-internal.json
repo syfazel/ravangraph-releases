@@ -2,19 +2,21 @@
   "schema": 1,
   "status": "available",
   "channel": "internal",
-  "version_code": 420,
-  "version_name": "4.3.0-test",
-  "min_supported_code": 420,
+  "version_code": 421,
+  "version_name": "4.4.0-test",
+  "min_supported_code": 421,
   "mandatory": true,
-  "published_at": "2026-12-15T16:26:35+03:30",
+  "published_at": "2026-12-15T16:49:20+03:30",
   "apk_urls": [
-    "https://github.com/syfazel/ravangraph-releases/releases/download/v4.3.0-test/RavanGraph-4.3.0-test.apk"
+    "https://github.com/syfazel/ravangraph-releases/releases/download/v4.4.0-test/RavanGraph-4.4.0-test.apk"
   ],
-  "apk_size": 27441703,
-  "apk_sha256": "5632424678d3d36d63c2f368acf877f313734c3851a4a6813d2167350f89a07f",
+  "apk_size": 27454184,
+  "apk_sha256": "d48ce08358f28ecbb09a7a3fb03b523b10ab2e04473c012cf1a376ce8442eb15",
   "notes_fa": [
-    "اصلاح تنظیم آزمون و منطق ساخت آزمون"
+    "تحلیل مشتری بدون نام و رمز: هنگام اتصال به اینترنت شناسه نصب ناشناس این دستگاه، آی‌پی اتصال و نسخه اپ برای تحلیل مشتری ارسال می‌شود؛ نام و رمز و شماره و محتوای مطالعه ارسال نمی‌شود و در تنظیمات کلید خاموش کردن دارد",
+    "اصلاح نمایش نسخه داخل اپ و اسکن کامل کد برنامه",
+    "آپدیت اجباری خودکار داخل اپ با فقط یک تأیید نهایی اندروید"
   ],
   "key_id": "dcfe96b41b0ef8cb",
-  "signature": "/Zl2egVn+5LwoSDWhon7IQ8aNMi0//ezbwjsisT073DBn0KJnQK0pOjVzG1DCydcP8+9bD9cocrNxfNZwijOCQ=="
+  "signature": "NJgc/SyBNgdX/6W7LI0F57vVHQR4kudgcXhcwkr92Ur7NVZ3xfH66rObUYNxNhzwbLX7nAgu3QJWxhYfdaXiAQ=="
 }
