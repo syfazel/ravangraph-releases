@@ -17,18 +17,18 @@
 
 **صفحهٔ نصب:** https://syfazel.github.io/ravangraph-releases/
 
-نسخهٔ فعلی **4.1.0** است (۱۵ دسامبر ۲۰۲۶، اندروید arm64، حجم ۲۷٫۴ مگابایت):
+نسخهٔ فعلی **4.1.1** است (۱۵ دسامبر ۲۰۲۶، اندروید arm64، حجم ۲۷٫۴ مگابایت):
 
-- دانلود مستقیم: https://github.com/syfazel/ravangraph-releases/releases/download/v4.1.0-test/RavanGraph-4.1.0-test.apk
-- صفحهٔ نسخه: https://github.com/syfazel/ravangraph-releases/releases/tag/v4.1.0-test
-- هش SHA-256 فایل: `33b4408c913a3e8ae5bad02eb3239f31ba63ded271bceb07dd29125f7cfacc11`
+- دانلود مستقیم: https://github.com/syfazel/ravangraph-releases/releases/download/v4.1.1-test/RavanGraph-4.1.1-test.apk
+- صفحهٔ نسخه: https://github.com/syfazel/ravangraph-releases/releases/tag/v4.1.1-test
+- هش SHA-256 فایل: `b58d1df4cf3ec0adf91db6dce7814e1b19721cb7f85e8fa32487ccb6c6937830`
 
 نصب فقط با همان یک لینک ثابت انجام می‌شود و آپدیت‌های بعدی از داخل خود اپ می‌رسند؛ لینک تازه‌ای دست‌به‌دست نمی‌شود. اندروید برای نصب اپ بیرون از گوگل‌پلی اجازه می‌خواهد؛ در تنظیمات گوشی «اجازهٔ نصب از این مرورگر» را روشن کن و نصب را تأیید کن.
 
 ## آپدیت خودکار چطور کار می‌کند؟
 
 - اپ مانیفست کانال خودش را می‌خواند: [کانال پایدار](update-stable.json) برای حلقهٔ نصب و [کانال داخلی](update-internal.json) برای گوشی سازنده.
-- بررسی نسخهٔ تازه، دانلود ادامه‌پذیر و راستی‌آزمایی خودکار انجام می‌شود؛ در نصب فقط یک تأیید نهایی کاربر در اندروید می‌ماند.
+- بررسی نسخهٔ تازه هنگام باز شدن و بازگشت به اپ، دانلود ادامه‌پذیر و راستی‌آزمایی خودکار انجام می‌شود؛ در نصب فقط یک تأیید نهایی کاربر در اندروید می‌ماند. نسخه‌های قدیمی‌تر از حداقل پشتیبانی‌شده صفحهٔ آپدیت لازم می‌بینند و نمی‌توانند آن را رد کنند.
 - هر مانیفست با کلید Ed25519 امضا شده است؛ کلید عمومی در [manifest-signing-public-key.json](manifest-signing-public-key.json) است و قالب سند در [update.schema.json](update.schema.json) و نمونه‌اش در [update.example.json](update.example.json).
 - اپ پیش از دانلود امضا را بررسی می‌کند، پس از دانلود هش SHA-256 فایل را با مانیفست مقابله می‌کند و در پایان خود اندروید امضای APK و یکی‌بودن کلید با نسخهٔ نصب‌شده را کنترل می‌کند.
 - بستهٔ محتوای امضاشده دادهٔ سؤال‌ها و خوشه‌ها را بدون نصب APK تازه به‌روز می‌کند؛ اشاره‌گرهایش [content-stable.json](content-stable.json) و [content-internal.json](content-internal.json) هستند.
