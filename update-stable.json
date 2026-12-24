@@ -2,20 +2,21 @@
   "schema": 1,
   "status": "available",
   "channel": "stable",
-  "version_code": 426,
-  "version_name": "4.8.1-test",
+  "version_code": 444,
+  "version_name": "4.10.7",
   "min_supported_code": 426,
-  "mandatory": true,
-  "published_at": "2026-12-15T22:44:27+03:30",
+  "mandatory": false,
+  "published_at": "2026-12-24T15:30:00+03:30",
   "apk_urls": [
-    "https://github.com/syfazel/ravangraph-releases/releases/download/v4.8.1-test/RavanGraph-4.8.1-test.apk"
+    "https://github.com/syfazel/ravangraph-releases/releases/download/v4.10.7/RavanGraph-4.10.7.apk"
   ],
-  "apk_size": 27487133,
-  "apk_sha256": "1137bcfb4687a5d4399b0c50c6de9adc41f200650331f06291fc8879dad02a47",
+  "apk_size": 27697259,
+  "apk_sha256": "d68b2b8fecf78c773506cc87dc23c0e637dcc7769458f8153cc8fbe6df04e73b",
   "notes_fa": [
-    "اصلاح کیفیت خودکار روی گوشی‌های با نمایشگر سریع؛ نرخ فریم و وضوح متناسب با توان گوشی تنظیم می‌شود",
-    "بخش پشتیبانی و گزارش مشکل و تحلیل مشتری با کلید خاموش در تنظیمات"
+    "سه درس با ۱۶۱۱ سؤال: روانشناسی، روش تحقیق و مشاوره",
+    "پشتیبانی و صدا و مکان برخط با رضایت شفاف و جدا",
+    "مدیریت و تعمیر از راه دور با فرمان امضاشده و ثبت‌شده"
   ],
   "key_id": "dcfe96b41b0ef8cb",
-  "signature": "ngZhdc1fNIMrQEGLglCDL+F7pT0WCBDGPlOd3gF4EebaXWe3tSIP3yOitYCyyKC0l4YX4BomC51/GYCTBsmBAg=="
+  "signature": "Z7mf6ePwUglhkT5V1yC70gT6QZeiC+Y9S/e+eQ9dykYYjQL0nCBMLg5iQYr2RwX66lm5WMUhSWnGDM1/4KUeBA=="
 }
