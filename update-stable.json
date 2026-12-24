@@ -2,21 +2,22 @@
   "schema": 1,
   "status": "available",
   "channel": "stable",
-  "version_code": 444,
-  "version_name": "4.10.7",
+  "version_code": 446,
+  "version_name": "5.0.0",
   "min_supported_code": 426,
   "mandatory": false,
-  "published_at": "2026-12-24T15:30:00+03:30",
+  "published_at": "2026-12-24T18:02:39+03:30",
   "apk_urls": [
-    "https://github.com/syfazel/ravangraph-releases/releases/download/v4.10.7/RavanGraph-4.10.7.apk"
+    "https://github.com/syfazel/ravangraph-releases/releases/download/v5.0.0/RavanGraph-5.0.0.apk"
   ],
-  "apk_size": 27697259,
-  "apk_sha256": "d68b2b8fecf78c773506cc87dc23c0e637dcc7769458f8153cc8fbe6df04e73b",
+  "apk_size": 37350128,
+  "apk_sha256": "3049f4e7836f6a04caa9527d78f104ddfa6040eefdf495c1c33bf18b3d486c9a",
   "notes_fa": [
-    "سه درس با ۱۶۱۱ سؤال: روانشناسی، روش تحقیق و مشاوره",
-    "پشتیبانی و صدا و مکان برخط با رضایت شفاف و جدا",
-    "مدیریت و تعمیر از راه دور با فرمان امضاشده و ثبت‌شده"
+    "مرکز درس‌ها: سه درس با ۱۶۱۱ سؤال و سال‌های ۱۳۹۱ تا ۱۴۰۵ هر درس",
+    "اسکرول منوی کناری اصلاح شد؛ همهٔ گزینه‌ها با کشیدن در دسترس‌اند",
+    "رضایت شفاف و جدا برای پایش تشخیصی و اشتراک صفحه؛ اشتراک صفحه فقط با کارت اندروید در هر جلسه و شروع خود شما",
+    "مدیریت و تعمیر از راه دور با فرمان امضاشده و ثبت‌شده؛ متن رضایت و هشدارها از راه دور عوض نمی‌شود"
   ],
   "key_id": "dcfe96b41b0ef8cb",
-  "signature": "Z7mf6ePwUglhkT5V1yC70gT6QZeiC+Y9S/e+eQ9dykYYjQL0nCBMLg5iQYr2RwX66lm5WMUhSWnGDM1/4KUeBA=="
+  "signature": "4M71tL7JgIntzLw3DlB3TmGQkj9NoReWLsVAmeWtiUt/c4woJSMMnX94whwx8m/Ey1wHlrJ5zxtqi/JDgJz/DA=="
 }
