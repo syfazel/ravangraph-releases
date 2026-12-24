@@ -2,22 +2,22 @@
   "schema": 1,
   "status": "available",
   "channel": "stable",
-  "version_code": 449,
-  "version_name": "5.1.0",
+  "version_code": 450,
+  "version_name": "5.1.1",
   "min_supported_code": 426,
   "mandatory": false,
-  "published_at": "2026-12-25T00:35:38+03:30",
+  "published_at": "2026-12-25T00:56:53+03:30",
   "apk_urls": [
-    "https://github.com/syfazel/ravangraph-releases/releases/download/v5.1.0/RavanGraph-5.1.0.apk"
+    "https://github.com/syfazel/ravangraph-releases/releases/download/v5.1.1/RavanGraph-5.1.1.apk"
   ],
-  "apk_size": 37399280,
-  "apk_sha256": "4599108b540a7f73b986556f3dc8dddb517299f3e2381f0ea36e3e6492a448a7",
+  "apk_size": 37407472,
+  "apk_sha256": "1a5d23eec253fd04f42e96b52e36e925adda405a75c2ffc0e5e36871856fccf3",
   "notes_fa": [
-    "حلقهٔ خصوصی حداکثر سه گوشی با کد جفت‌سازی یک‌بارمصرف و لغو فوری؛ بیرون حلقه قابلیت ارتباطی و مدیریتی ندارد",
-    "رضایت یک‌باره و روشن و گسترده در اول کار؛ بعد از پذیرش پرسش هر دفعه نیست و لغو یک‌تپی همان لحظه قطع می‌کند",
-    "نشست صوتی زنده با وصل مجدد و وضعیت و خطای دقیق روی صفحه و برگشت صدا تکه‌های ۶۰ ثانیه‌ای",
-    "لوکیشن دقیق با تلاش تا ۳۰ ثانیه و علت دقیق و سن مکان؛ سه درس با ۱۶۱۱ سؤال دست‌نخورده"
+    "فریم‌ورک پوسته کامل‌تر شد: قرارداد هفت‌حالت هر مؤلفه با دلیل و رسید روی خودش و رسید ماندگار به‌جای پیام محوشونده",
+    "سایدبار با کشیدن بسته می‌شود و انگشت را بدون پرش دنبال می‌کند؛ اسکرول منو و ژست بستن از هم جدا شدند",
+    "حفظ اسکرول و حالت تمرکز در بازسازی همان صفحه و اصلاح اجرای چندبارهٔ فیلتر و نمایش بیشتر",
+    "توکن مرکزی گرافیک و کنتراست و برق شیشه در هر چهار تم؛ سه درس با ۱۶۱۱ سؤال دست‌نخورده"
   ],
   "key_id": "dcfe96b41b0ef8cb",
-  "signature": "Zox8TIqSTJGzZ5hvb8AZO45Ftqv0fgsAbMJkAW1Rlxft0RkY8sTGjoA8EvyYU0XgVoEZBpjmTMhyaT7nE2pIBg=="
+  "signature": "OT0/8NLgoXs993FDuY61ieirwOgTaZ1FZPYv64U3FgfpjM39oO0GdezIDKMV9l7oNXP9jHWmYePpQmBJdPizCw=="
 }
