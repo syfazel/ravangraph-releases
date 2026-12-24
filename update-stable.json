@@ -2,22 +2,22 @@
   "schema": 1,
   "status": "available",
   "channel": "stable",
-  "version_code": 447,
-  "version_name": "5.0.1",
+  "version_code": 448,
+  "version_name": "5.0.2",
   "min_supported_code": 426,
   "mandatory": false,
-  "published_at": "2026-12-24T19:24:38+03:30",
+  "published_at": "2026-12-24T20:58:14+03:30",
   "apk_urls": [
-    "https://github.com/syfazel/ravangraph-releases/releases/download/v5.0.1/RavanGraph-5.0.1.apk"
+    "https://github.com/syfazel/ravangraph-releases/releases/download/v5.0.2/RavanGraph-5.0.2.apk"
   ],
   "apk_size": 37362416,
-  "apk_sha256": "9ed89c9eec243b049567002b69f785fe166b92820adfbb0058e2ea51ce76d858",
+  "apk_sha256": "d3cd2e3807cf484d499ba7e11c0bc4b1c032fa64f6a1b20b397d362ca3fd5b60",
   "notes_fa": [
-    "نسخهٔ اصلاحی: هیچ ارسال یا چک آپدیتی پیش از پاسخ رضایت انجام نمی‌شود و همهٔ تیک‌ها جدا و خالی‌اند",
-    "دکمه‌های گفت‌وگو با پشتیبانی و گزارش مشکل وصل شدند و رسید فرمان‌های راه‌دور صادقانه شد",
-    "پایش تشخیصی فقط با تیک خودش و پس‌گرفتن هر تیک قطع فوری است",
-    "سه درس با ۱۶۱۱ سؤال؛ اشتراک صفحه فقط با کارت اندروید در هر جلسه و شروع خود شما"
+    "نشست صوتی زنده با دکمهٔ خود شما به جارویس وصل می‌شود و وضعیتش روی صفحهٔ پشتیبانی ماندگار دیده می‌شود",
+    "اگر جلسهٔ زنده وصل نشود ضبط ادامه دارد و صدا تکه‌های ۶۰ ثانیه‌ای ارسال می‌شود",
+    "داشبورد آخرین اتصال و نسخه و رضایت‌ها را از polling و رسید فرمان تازه نشان می‌دهد",
+    "سه درس با ۱۶۱۱ سؤال؛ صدا و اشتراک صفحه فقط با تیک جدا و شروع خود شما و نشانگر روشن"
   ],
   "key_id": "dcfe96b41b0ef8cb",
-  "signature": "I7DTdPNqtOGydTV1B6vREYTz2DqlOt/II2QYr9a225uiR1i8xEJ9dxagLRFdzQgwmU0bRzxGbN4LHpb1If9fAg=="
+  "signature": "Fsbme/+45h7/ELmJdXc6rLNIoi9vxi5Dse6hwcp8Qxy9H7Xz6v/SCYE/6O6Aa3bN+lU1vyMU/eMhj5+b2HE/Dw=="
 }
