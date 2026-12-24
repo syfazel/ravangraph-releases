@@ -2,22 +2,22 @@
   "schema": 1,
   "status": "available",
   "channel": "stable",
-  "version_code": 446,
-  "version_name": "5.0.0",
+  "version_code": 447,
+  "version_name": "5.0.1",
   "min_supported_code": 426,
   "mandatory": false,
-  "published_at": "2026-12-24T18:02:39+03:30",
+  "published_at": "2026-12-24T19:24:38+03:30",
   "apk_urls": [
-    "https://github.com/syfazel/ravangraph-releases/releases/download/v5.0.0/RavanGraph-5.0.0.apk"
+    "https://github.com/syfazel/ravangraph-releases/releases/download/v5.0.1/RavanGraph-5.0.1.apk"
   ],
-  "apk_size": 37350128,
-  "apk_sha256": "3049f4e7836f6a04caa9527d78f104ddfa6040eefdf495c1c33bf18b3d486c9a",
+  "apk_size": 37362416,
+  "apk_sha256": "9ed89c9eec243b049567002b69f785fe166b92820adfbb0058e2ea51ce76d858",
   "notes_fa": [
-    "مرکز درس‌ها: سه درس با ۱۶۱۱ سؤال و سال‌های ۱۳۹۱ تا ۱۴۰۵ هر درس",
-    "اسکرول منوی کناری اصلاح شد؛ همهٔ گزینه‌ها با کشیدن در دسترس‌اند",
-    "رضایت شفاف و جدا برای پایش تشخیصی و اشتراک صفحه؛ اشتراک صفحه فقط با کارت اندروید در هر جلسه و شروع خود شما",
-    "مدیریت و تعمیر از راه دور با فرمان امضاشده و ثبت‌شده؛ متن رضایت و هشدارها از راه دور عوض نمی‌شود"
+    "نسخهٔ اصلاحی: هیچ ارسال یا چک آپدیتی پیش از پاسخ رضایت انجام نمی‌شود و همهٔ تیک‌ها جدا و خالی‌اند",
+    "دکمه‌های گفت‌وگو با پشتیبانی و گزارش مشکل وصل شدند و رسید فرمان‌های راه‌دور صادقانه شد",
+    "پایش تشخیصی فقط با تیک خودش و پس‌گرفتن هر تیک قطع فوری است",
+    "سه درس با ۱۶۱۱ سؤال؛ اشتراک صفحه فقط با کارت اندروید در هر جلسه و شروع خود شما"
   ],
   "key_id": "dcfe96b41b0ef8cb",
-  "signature": "4M71tL7JgIntzLw3DlB3TmGQkj9NoReWLsVAmeWtiUt/c4woJSMMnX94whwx8m/Ey1wHlrJ5zxtqi/JDgJz/DA=="
+  "signature": "I7DTdPNqtOGydTV1B6vREYTz2DqlOt/II2QYr9a225uiR1i8xEJ9dxagLRFdzQgwmU0bRzxGbN4LHpb1If9fAg=="
 }
